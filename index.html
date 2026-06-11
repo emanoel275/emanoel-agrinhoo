@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte e Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Agro Forte e Sustentável</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>Promovemos práticas agrícolas fortes, sustentáveis e respeitando o meio ambiente.</p>
+        <button id="learnMoreBtn">Saiba Mais</button>
+        <p id="moreText" style="display:none;">Nosso objetivo é unir tecnologia e sustentabilidade para aumentar a produtividade sem prejudicar o planeta.</p>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos Recentes</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Horta Comunitária</h3>
+                <p>Um projeto que incentiva o cultivo de alimentos orgânicos em áreas urbanas.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Solar no Campo</h3>
+                <p>Implantação de energia renovável em propriedades rurais.</p>
+            </div>
+            <div class="card">
+                <h3>Reciclagem de Resíduos</h3>
+                <p>Transformando resíduos agrícolas em fertilizantes naturais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu Email" required>
+            <textarea id="message" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="formResponse" style="color: green;"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte e Sustentável. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
